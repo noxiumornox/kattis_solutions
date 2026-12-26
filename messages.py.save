@@ -1,0 +1,11 @@
+import sys
+
+raw_dict, raw_msgs, _ = sys.stdin.read().split('#')
+
+dictionary = raw_dict.strip().splitlines()
+messages = raw_msgs.strip().splitlines()
+r = [-1] * 2
+
+print("Dictionary:", dictionary)
+print("Messages:", messages)
+
