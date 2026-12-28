@@ -1,5 +1,6 @@
-import fileinput
+import sys
+
 r = 1
-for line in fileinput.input():
-    r *= int(line.strip())
+for line in sys.stdin:
+    r *= int(line)
 print(r)
