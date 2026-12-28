@@ -1,6 +1,6 @@
 import fileinput
 x = []
 for line in fileinput.input():
-    x.append(line)
+    x.append(str(line.strip()))
 
-print(''.join())
+print(''.join(x))
