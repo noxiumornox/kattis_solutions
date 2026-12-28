@@ -1,5 +1,2 @@
-r = str(input().strip())
-if r % 10 == 0:
-    print("Jebb")
-else:
-    print("Neibb")
+r = int(input().strip())
+print("Neibb" if r % 10 == 0 else "Jebb")
