@@ -1,5 +1,5 @@
-r = str(input().strip())
-if "cov" in r:
+r = input().strip()
+if "COV" in r:
     print("Veikur!")
 else:
     print("Ekki veikur!")
