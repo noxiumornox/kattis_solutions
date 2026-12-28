@@ -1,2 +1,3 @@
-a,b = map(int,input().strip())
+a = int(input())
+b = int(input())
 print(a*b)
