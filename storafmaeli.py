@@ -1,2 +1,5 @@
 r = str(input())
-print("Neibb" if r % 10 == 0 else "Jebb")
+if r % 10 == 0:
+    print("Jebb")
+else:
+    print("Neibb")
